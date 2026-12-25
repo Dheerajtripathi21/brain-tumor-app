@@ -1,0 +1,5 @@
+streamlit
+tensorflow==2.22.0
+huggingface_hub
+numpy
+pillow
