@@ -4,7 +4,7 @@ A deep learning web app that classifies brain MRI images into four classes: glio
 
 **Educational demo only. This is not a medical tool and not a diagnosis. Please consult a doctor.**
 
-## Live demo
+[## Live demo](https://brain-tumor-app-9y89rdhqwgmayuwpyogzkw.streamlit.app/)
 
 Add your Streamlit app link here.
 
